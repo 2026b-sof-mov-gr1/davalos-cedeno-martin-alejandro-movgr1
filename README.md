@@ -17,6 +17,13 @@ davalos-cedeno-martin-alejandro-movgr1/
 ├── README.md                                    # Documentación general del repositorio
 ├── .gitignore                                   # Filtro de artefactos temporales y compilados
 │
+├── app_seguridad/                               # [Proyecto Mockups] App de Seguridad y Geolocalización
+│   ├── lib/main.dart                            # Punto de entrada y tema oscuro
+│   ├── lib/screens/                             # Pantallas: Login, OTP, MapHome, Settings, InstantStory, InstantLocation
+│   ├── lib/widgets/                             # Widgets: QuickContactsCard (CRUD), SecurityAlertDialog, DarkMapPainter
+│   ├── lib/services/                            # ContactService (operaciones CRUD para Amigos rápidos)
+│   └── lib/models/                              # Modelo Contact
+│
 ├── hola_mundo/                                  # [Práctica 1] App base Flutter y manejo de assets
 │   ├── lib/main.dart                            # Interfaz declarativa en Material Design 3
 │   └── pubspec.yaml                             # Manifiesto de paquetes y recursos
