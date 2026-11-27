@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "237814252190",
+    "project_id": "madc2026bmovgr1",
+    "storage_bucket": "madc2026bmovgr1.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:237814252190:android:b96cf6753929e4c0a5318f",
+        "android_client_info": {
+          "package_name": "com.example.madc2026movgr1"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC-ccRiisSTjtabBwILOfwF3gA-_SrifIo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

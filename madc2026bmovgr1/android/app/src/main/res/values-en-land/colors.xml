@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Paleta 7-Eleven: Escena 4 (Horizontal - Inglés) -> Par: Blanco y Verde -->
+    <color name="colorBackground">#FFFFFFFF</color>
+    <color name="colorText">#FF008060</color>
+</resources>

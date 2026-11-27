@@ -1,0 +1,32 @@
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Build artifacts
+**/build/
+**/.gradle/
+**/.dart_tool/
+**/.flutter-plugins
+**/.flutter-plugins-dependencies
+**/.cxx/
+**/.externalNativeBuild/
+
+# Local configuration
+**/local.properties
+**/flutter_export_environment.sh
+
+# IDE files
+**/.idea/
+**/*.iml
+**/*.ipr
+**/*.iws
+.vscode/
+
+# Signing files
+*.keystore
+*.jks

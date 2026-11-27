@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Paleta 7-Eleven: Escena 3 (Vertical - Inglés) -> Par: Rojo y Blanco -->
+    <color name="colorBackground">#FFEE3124</color>
+    <color name="colorText">#FFFFFFFF</color>
+</resources>
