@@ -12,7 +12,6 @@ class LoginScreen extends StatefulWidget {
 
 class _LoginScreenState extends State<LoginScreen> {
   final TextEditingController _emailController = TextEditingController();
-  final GlobalKey<FormState> _formKey = GlobalKey<FormState>();
 
   @override
   void dispose() {
@@ -21,14 +20,16 @@ class _LoginScreenState extends State<LoginScreen> {
   }
 
   void _onContinue() {
-    if (_formKey.currentState?.validate() ?? false) {
-      Navigator.push(
-        context,
-        MaterialPageRoute(
-          builder: (context) => OtpScreen(email: _emailController.text.trim()),
+    Navigator.push(
+      context,
+      MaterialPageRoute(
+        builder: (context) => OtpScreen(
+          email: _emailController.text.trim().isEmpty
+              ? 'correo@ejemplo.com'
+              : _emailController.text.trim(),
         ),
-      );
-    }
+      ),
+    );
   }
 
   @override
@@ -71,11 +72,9 @@ class _LoginScreenState extends State<LoginScreen> {
           SafeArea(
             child: Padding(
               padding: const EdgeInsets.symmetric(horizontal: 28.0),
-              child: Form(
-                key: _formKey,
-                child: Column(
-                  crossAxisAlignment: CrossAxisAlignment.start,
-                  children: [
+              child: Column(
+                crossAxisAlignment: CrossAxisAlignment.start,
+                children: [
                     const SizedBox(height: 60),
 
                     // Título estilizado bicolor (mockup 2.jpeg)
@@ -166,15 +165,6 @@ class _LoginScreenState extends State<LoginScreen> {
                             vertical: 18,
                           ),
                         ),
-                        validator: (value) {
-                          if (value == null || value.trim().isEmpty) {
-                            return 'Por favor ingresa un correo válido';
-                          }
-                          if (!value.contains('@') || !value.contains('.')) {
-                            return 'Formato de correo no válido';
-                          }
-                          return null;
-                        },
                       ),
                     ),
 
@@ -223,9 +213,8 @@ class _LoginScreenState extends State<LoginScreen> {
                 ),
               ),
             ),
-          ),
-        ],
-      ),
-    );
+          ],
+        ),
+      );
+    }
   }
-}
