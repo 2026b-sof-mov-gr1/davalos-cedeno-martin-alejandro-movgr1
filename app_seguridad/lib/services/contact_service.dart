@@ -49,9 +49,7 @@ class ContactService extends ChangeNotifier {
   // ============================================================
   // 2. READ (Leer / Consultar)
   // ============================================================
-  /// Operación READ principal: retorna la lista completa de contactos
-  /// protegida como una lista inmutable (List.unmodifiable) para evitar
-  /// mutaciones accidentales fuera del servicio.
+
   List<Contact> readContacts() {
     return List<Contact>.unmodifiable(_contacts);
   }
